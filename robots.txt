@@ -1,0 +1,10 @@
+User-agent: Yandex
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ksu-lgtm.github.io/my-site/sitemap.xml
