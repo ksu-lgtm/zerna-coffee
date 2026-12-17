@@ -7,4 +7,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ksu-lgtm.github.io/my-site/sitemap.xml
+Sitemap: https://ksu-lgtm.github.io/zerna-coffee/sitemap.xml
